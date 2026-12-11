@@ -24,11 +24,14 @@
   },
   "homepage": "https://github.com/vinq1911/onion-auth#readme",
   "dependencies": {
-    "njwt": "^1.1.0",
+    "njwt": "^2.0.1",
     "secure-random": "^1.1.2"
   },
   "devDependencies": {
     "assert": "^2.0.0",
-    "mocha": "^9.1.1"
+    "mocha": "^12.0.3"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
   }
 }
